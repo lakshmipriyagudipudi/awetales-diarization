@@ -1,0 +1,6 @@
+numpy 
+librosa 
+soundfile 
+openai-whisper 
+scipy 
+torch
